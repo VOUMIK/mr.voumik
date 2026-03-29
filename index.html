@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html lang="bn" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>MR.VOUMIK | Secure Management Vault v6.5</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&amp;family=Hind+Siliguri:wght@300;500;700&amp;display=swap" rel="stylesheet" />
+    <style>
+        <![CDATA[
+        :root { --accent: #00ffcc; --bg: #05070a; --card: #12151c; --text: #d1d5db; --font-bn: 'Hind Siliguri', sans-serif; --font-en: 'Orbitron', sans-serif; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-bn); padding-bottom: 120px; }
+        
+        /* 📢 Glowing MR.VOUMIK Header */
+        header { text-align: center; padding: 60px 20px; background: radial-gradient(circle at top, #002b24 0%, var(--bg) 90%); border-bottom: 1px solid #1f2937; }
+        header h1 { font-family: var(--font-en); color: var(--accent); font-size: 32px; margin: 0; text-transform: uppercase; letter-spacing: 5px; text-shadow: 0 0 20px var(--accent); }
+        header p { font-size: 13px; opacity: 0.7; margin-top: 10px; letter-spacing: 1px; }
+
+        .container { padding: 15px; max-width: 600px; margin: 0 auto; }
+        .section-title { font-weight: 700; margin: 35px 0 15px; padding-left: 5px; font-size: 16px; color: var(--accent); text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
+
+        /* 💠 Quick Service Grid */
+        .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 25px 0; }
+        .service-card { background: var(--card); border: 1px solid #30363d; border-radius: 15px; padding: 20px 5px; text-align: center; cursor: pointer; transition: 0.3s; }
+        .service-card:active { transform: scale(0.95); background: #1c2128; border-color: var(--accent); }
+        .service-card i { font-size: 28px; margin-bottom: 10px; display: block; }
+        .service-card b { font-size: 10px; color: #fff; display: block; text-transform: uppercase; line-height: 1.3; }
+
+        /* 📊 Rate List Style */
+        .rate-row { background: var(--card); border-radius: 15px; padding: 15px; margin-bottom: 12px; display: flex; align-items: center; gap: 15px; border: 1px solid #2d333b; }
+        .rate-row i { font-size: 22px; color: var(--accent); width: 30px; text-align: center; }
+        .rate-info b { display: block; font-size: 15px; color: #fff; margin-bottom: 2px; }
+        .rate-info span { font-size: 13px; color: var(--accent); font-weight: 800; }
+        .order-btn { margin-left: auto; background: var(--accent); color: #000; border: none; padding: 8px 12px; border-radius: 8px; font-weight: 800; font-size: 11px; cursor: pointer; }
+
+        /* 📞 Contact Support */
+        .contact-box { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+        .contact-btn { background: #fff; color: #000; padding: 12px; border-radius: 10px; text-align: center; text-decoration: none; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+
+        /* 🛠️ Protected CEO Admin Panel */
+        #admin-panel { display: none !important; background: #080808; border-top: 3px solid var(--accent); padding: 20px; position: fixed; bottom: 0; left: 0; width: 100%; box-sizing: border-box; z-index: 2000; border-radius: 25px 25px 0 0; max-height: 85vh; overflow-y: auto; }
+        .admin-input { width: 100%; padding: 12px; margin-bottom: 10px; background: #111; border: 1px solid #333; color: #fff; border-radius: 8px; font-size: 13px;
